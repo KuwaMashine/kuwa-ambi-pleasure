@@ -1,0 +1,18 @@
+{
+  "release": "2026-12-03",
+  "devices": [
+    {
+      "old": "EMUK Ambi-Pleasure 0.1.amxd",
+      "name": "Kuwa Ambi-Pleasure 0.1.amxd",
+      "title": "Ambi-Pleasure",
+      "slug": "ambi-pleasure",
+      "group": "sound-lab",
+      "published_before_sha256": "2ce627afcfd53f5cd881e3acc1a6a9d0229e72d796af08b7369ac6e01660d69a",
+      "sha256": "d384846fb648bb9fb01fd466202c20ef47c175d61e1e007193f986cdd2abbe0b",
+      "bytes": 217802,
+      "repository": "kuwa-ambi-pleasure",
+      "parameter_identity_preserved": true,
+      "embedded_support_code_preserved": true
+    }
+  ]
+}
